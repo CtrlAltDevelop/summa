@@ -2,6 +2,20 @@
 
 # Summa
 
+[![CI](https://github.com/CtrlAltDevelop/summa/actions/workflows/ci.yml/badge.svg)](https://github.com/CtrlAltDevelop/summa/actions/workflows/ci.yml)
+[![Landing preview](https://github.com/CtrlAltDevelop/summa/actions/workflows/landing-preview.yml/badge.svg)](https://github.com/CtrlAltDevelop/summa/actions/workflows/landing-preview.yml)
+[![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-%E2%89%A53.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Django](https://img.shields.io/badge/Django-5.2%2B-092E20?logo=django&logoColor=white)](https://www.djangoproject.com/)
+[![Flutter](https://img.shields.io/badge/Flutter-app-02569B?logo=flutter&logoColor=white)](https://flutter.dev)
+[![Dart](https://img.shields.io/badge/Dart-%5E3.14-0175C2?logo=dart&logoColor=white)](https://dart.dev)
+[![gRPC](https://img.shields.io/badge/gRPC-protobuf-244C5A?logo=grpc&logoColor=white)](https://grpc.io/)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+[![Redis](https://img.shields.io/badge/Redis-7-DC382D?logo=redis&logoColor=white)](https://redis.io/)
+[![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)](https://docs.docker.com/compose/)
+[![Live demo](https://img.shields.io/badge/demo-live-brightgreen)](https://ctrlaltdevelop.github.io/summa/)
+[![Last commit](https://img.shields.io/github/last-commit/CtrlAltDevelop/summa)](https://github.com/CtrlAltDevelop/summa/commits)
+
 **Personal accounting for Iran: see expenses, installments and assets in one place.**
 
 *Persian-first, multi-currency, fed by bank SMS.*
