@@ -91,7 +91,7 @@ def _format(moment: datetime, ident: object = "") -> str:
     return f"{moment.isoformat()}{_SEPARATOR}{ident}"
 
 
-def _page(query: "QuerySet[Any]", cursor: str, limit: int) -> tuple[list[Any], str, bool]:
+def _page(query: QuerySet[Any], cursor: str, limit: int) -> tuple[list[Any], str, bool]:
     """The next rows of one feed, the cursor after them, and whether the page was full."""
     position = _parse(cursor)
     if position is not None:

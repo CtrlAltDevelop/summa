@@ -36,7 +36,7 @@ def validate(raw: str, sms: str) -> SmsFacts | None:
     """Facts if ``raw`` is a well-formed answer whose amount is in ``sms``, else ``None``."""
     try:
         data: Any = json.loads(raw)
-    except (TypeError, ValueError):
+    except TypeError, ValueError:
         return None
     if not isinstance(data, dict) or data.get("kind") == "ignore":
         return None
