@@ -5,15 +5,11 @@ name: Landing preview
 # that it needs the real server.
 
 on:
-  # A PR to main builds and tests the site; once it is merged the site is published.
   pull_request:
     branches: [main]
-    paths: ['landing/**', '.github/workflows/landing-preview.yml']
-  pull_request_target:
-    types: [closed]
-    branches: [main]
-    paths: ['landing/**', '.github/workflows/landing-preview.yml']
-  workflow_dispatch:
+    paths:
+      - 'landing/**'
+      - '.github/workflows/landing-preview.yml'
 
 permissions:
   contents: read
