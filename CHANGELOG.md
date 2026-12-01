@@ -6,6 +6,31 @@ All notable changes to Summa are recorded here. The format follows
 share one version, kept in `app/pubspec.yaml`, `backend/pyproject.toml` and
 `landing/package.json`.
 
+## [1.0.1] - 2026-12-01
+
+Maintenance release: newer toolchains and dependencies, no new features.
+
+### Added
+- This changelog.
+- CI, license and stack badges in the README.
+
+### Changed
+- The backend requires Python 3.15. The code uses 3.15 syntax, ruff and mypy
+  target 3.15, and `backend/uv.lock` records the resolved dependencies.
+- CI uses the shared `CtrlAltDevelop/ci-workflows` workflows: the backend is
+  tested on Python 3.15 and the app is checked with Flutter 3.50.0. CI and the
+  landing preview run only on pull requests into main.
+- Dependencies: actions/setup-node 7, actions/upload-pages-artifact 5 and
+  actions/deploy-pages 5; Vite 8.4.0 and Vitest 5.1.2 for the landing site;
+  django-unfold 0.110.1, websockets 17.4, watchfiles 1.3.0, pytest 9.2.0 and
+  mypy-protobuf 5.1.0 or newer for the backend; grpcio 1.86.0 in the backend
+  lock.
+
+### Fixed
+- gRPC stubs regenerated for grpcio 1.86.0, so `manage.py protos --check`
+  passes on a fresh install again.
+- The app and docs tests compare file paths portably.
+
 ## [1.0.0] - 2026-11-24
 
 First release of Summa, a personal-accounting app (expenses, installments and
@@ -30,4 +55,5 @@ assets) for Iran.
   language switch, and not every screen has had an LTR review. See
   `docs/phases/phase-19-english.md`.
 
+[1.0.1]: https://github.com/CtrlAltDevelop/summa/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/CtrlAltDevelop/summa/releases/tag/v1.0.0
