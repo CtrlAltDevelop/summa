@@ -139,14 +139,14 @@ requires-dist = [
     { name = "django", specifier = ">=5.2,<7.0" },
     { name = "django-ninja", specifier = ">=1.4,<2.0" },
     { name = "django-socio-grpc", specifier = ">=0.25,<1.0" },
-    { name = "django-unfold", specifier = ">=0.104,<1.0" },
+    { name = "django-unfold", specifier = ">=0.110.1,<1.0" },
     { name = "fakeredis", marker = "extra == 'dev'", specifier = ">=2.26,<3.0" },
     { name = "httpx", marker = "extra == 'oauth'", specifier = ">=0.28,<1.0" },
     { name = "mypy", marker = "extra == 'dev'", specifier = ">=1.15" },
-    { name = "mypy-protobuf", marker = "extra == 'dev'", specifier = ">=3.6" },
+    { name = "mypy-protobuf", marker = "extra == 'dev'", specifier = ">=5.1.0" },
     { name = "pyjwt", specifier = ">=2.10,<3.0" },
     { name = "pyotp", marker = "extra == 'totp'", specifier = ">=2.9,<3.0" },
-    { name = "pytest", marker = "extra == 'dev'", specifier = ">=8.3" },
+    { name = "pytest", marker = "extra == 'dev'", specifier = ">=9.2.0" },
     { name = "pytest-cov", marker = "extra == 'dev'", specifier = ">=6.0" },
     { name = "pytest-django", marker = "extra == 'dev'", specifier = ">=4.11" },
     { name = "python-dotenv", specifier = ">=1.2.4,<2.0" },
@@ -155,8 +155,8 @@ requires-dist = [
     { name = "ruff", marker = "extra == 'dev'", specifier = ">=0.11" },
     { name = "strawberry-graphql-django", specifier = ">=0.88,<1.0" },
     { name = "uvicorn", marker = "extra == 'asgi'", specifier = ">=0.54.0,<1.0" },
-    { name = "watchfiles", marker = "extra == 'asgi'", specifier = ">=1.0,<2.0" },
-    { name = "websockets", marker = "extra == 'asgi'", specifier = ">=15,<18" },
+    { name = "watchfiles", marker = "extra == 'asgi'", specifier = ">=1.3.0,<2.0" },
+    { name = "websockets", marker = "extra == 'asgi'", specifier = ">=17.4,<18" },
 ]
 provides-extras = ["oauth", "redis", "totp", "asgi", "all", "dev"]
 
