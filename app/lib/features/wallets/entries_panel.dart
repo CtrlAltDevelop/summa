@@ -133,7 +133,7 @@ class _EntryTileState extends ConsumerState<_EntryTile> {
                     Text(
                       [
                         formatJalaliDate(entry.occurredAt.toLocal()),
-                        if (categoryName != null) categoryName,
+                        ?categoryName,
                         if (entry.outsideTotals) l10n.entryOutsideTag,
                         if (entry.splitId.isNotEmpty) l10n.entrySplitTag,
                         if (entry.refundedMinor > 0) l10n.entryRefundedTag,
