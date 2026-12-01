@@ -30,6 +30,8 @@ Maintenance release: newer toolchains and dependencies, no new features.
 - gRPC stubs regenerated for grpcio 1.86.0, so `manage.py protos --check`
   passes on a fresh install again.
 - The app and docs tests compare file paths portably.
+- The Flutter app uses the split `material_ui` and `cupertino_ui` packages so
+  Flutter 3.50 analysis remains clean under the shared verification workflow.
 
 ## [1.0.0] - 2026-11-24
 
