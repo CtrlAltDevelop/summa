@@ -1,13 +1,14 @@
 name: summa
 description: "A new Flutter project."
 publish_to: 'none'
-version: 0.1.0+1
+version: 1.0.1+2
 
 environment:
   sdk: ^3.14.0
 
 dependencies:
   crypto: ^3.0.8
+  cupertino_ui: ^1.1.7
   fixnum: ^1.1.1
   flutter:
     sdk: flutter

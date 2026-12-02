@@ -34,7 +34,7 @@ void main() {
       await store.write('k', 'two');
 
       expect(await store.read('k'), 'two');
-      expect(dir.listSync().map((e) => e.path.split('/').last), ['k.json']);
+      expect(dir.listSync().map((e) => e.uri.pathSegments.last), ['k.json']);
     },
   );
 
