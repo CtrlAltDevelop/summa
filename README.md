@@ -2,7 +2,7 @@
 
 # Summa
 
-[![CI](https://github.com/CtrlAltDevelop/summa/actions/workflows/ci.yml/badge.svg)](https://github.com/CtrlAltDevelop/summa/actions/workflows/ci.yml)
+[![CI](https://github.com/CtrlAltDevelop/summa/actions/workflows/ci.yml/badge.svg?branch=develop&event=pull_request)](https://github.com/CtrlAltDevelop/summa/actions/workflows/ci.yml)
 [![Landing preview](https://github.com/CtrlAltDevelop/summa/actions/workflows/landing-preview.yml/badge.svg)](https://github.com/CtrlAltDevelop/summa/actions/workflows/landing-preview.yml)
 [![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-%E2%89%A53.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
