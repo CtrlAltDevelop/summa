@@ -25,7 +25,7 @@ jobs:
 
   app:
     name: App
-    uses: CtrlAltDevelop/ci-workflows/.github/workflows/flutter-android.yml@v1.1.1
+    uses: CtrlAltDevelop/ci-workflows/.github/workflows/flutter-android.yml@v1.2.0
     permissions:
       contents: read
     with:

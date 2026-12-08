@@ -6,6 +6,16 @@ All notable changes to Summa are recorded here. The format follows
 share one version, kept in `app/pubspec.yaml`, `backend/pyproject.toml` and
 `landing/package.json`.
 
+## [1.0.2] - 2026-12-08
+
+Dependency updates, no new features.
+
+### Changed
+- Dependencies: material_ui 1.12.0 and grpc 5.2.1 for the app; Vite 8.4.1 for
+  the landing site; django 6.1.4 or newer, uvicorn, pyjwt 2.15.1 or newer,
+  fakeredis and pytest-django 4.14.0 or newer for the backend; the shared
+  Flutter Android CI workflow.
+
 ## [1.0.1] - 2026-12-01
 
 Maintenance release: newer toolchains and dependencies, no new features.
@@ -57,5 +67,6 @@ assets) for Iran.
   language switch, and not every screen has had an LTR review. See
   `docs/phases/phase-19-english.md`.
 
+[1.0.2]: https://github.com/CtrlAltDevelop/summa/compare/v1.0.1...v1.0.2
 [1.0.1]: https://github.com/CtrlAltDevelop/summa/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/CtrlAltDevelop/summa/releases/tag/v1.0.0

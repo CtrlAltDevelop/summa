@@ -1,7 +1,7 @@
 name: summa
 description: "A new Flutter project."
 publish_to: 'none'
-version: 1.0.1+2
+version: 1.0.2+3
 
 environment:
   sdk: ^3.14.0
@@ -16,10 +16,10 @@ dependencies:
     sdk: flutter
   flutter_riverpod: ^3.5.0
   flutter_secure_storage: ^11.2.0
-  grpc: ^5.2.0
+  grpc: ^5.2.1
   intl: ^0.20.3
   local_auth: ^3.0.2
-  material_ui: ^1.1.0
+  material_ui: ^1.12.0
   path_provider: ^2.1.6
   protobuf: ^6.1.0
   shamsi_date: ^1.1.1
