@@ -85,7 +85,7 @@ docs/      documentation, roadmap and one doc per phase
 
 ## Quick start
 
-Prerequisites: Flutter, Python 3.14, and for the contracts `brew install protobuf buf` and `dart pub global activate protoc_plugin`.
+Prerequisites: Flutter, Python 3.15.3, and for the contracts `brew install protobuf buf` and `dart pub global activate protoc_plugin`.
 
 ```bash
 make setup      # backend venv + dependencies + flutter pub get
