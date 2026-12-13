@@ -4,7 +4,8 @@ publish_to: 'none'
 version: 1.0.2+3
 
 environment:
-  sdk: ^3.14.0
+  sdk: ^3.14.3
+  flutter: ">=3.50.3"
 
 dependencies:
   crypto: ^3.0.8
@@ -45,3 +46,7 @@ flutter:
           weight: 700
         - asset: assets/fonts/Vazirmatn/Vazirmatn-ExtraBold.ttf
           weight: 800
+
+dependency_overrides:
+  material_color_utilities: ^0.13.1
+  test_api: ^0.7.16
