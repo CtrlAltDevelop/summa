@@ -22,6 +22,8 @@ function here takes an optional pre-loaded list: a listing of forty products
 loads them once and hands the same list to all forty.
 """
 
+from __future__ import annotations
+
 from dataclasses import dataclass
 from datetime import datetime
 from decimal import ROUND_HALF_UP, Decimal

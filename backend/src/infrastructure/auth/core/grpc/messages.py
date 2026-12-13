@@ -11,6 +11,8 @@ OAuth apps without the authentication core, and importing ``flows`` at module
 scope would pull in models that project has no tables for.
 """
 
+from __future__ import annotations
+
 from typing import TYPE_CHECKING, Any
 
 from rest_framework import serializers
