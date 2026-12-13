@@ -30,7 +30,7 @@ jobs:
       contents: read
     with:
       working-directory: app
-      flutter-version: "3.50.0"
+      flutter-version: "3.50.3"
 
   # No shared buf workflow exists: this is the only caller, so it stays inline.
   contract:
