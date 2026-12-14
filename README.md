@@ -2,6 +2,9 @@
 
 # Summa
 
+**▶ [Live site](https://ctrlaltdevelop.github.io/summa/)** — static preview of the landing site; no backend, so prices are samples and
+the chat demo does not work.
+
 [![CI](https://github.com/CtrlAltDevelop/summa/actions/workflows/ci.yml/badge.svg?branch=develop&event=pull_request)](https://github.com/CtrlAltDevelop/summa/actions/workflows/ci.yml)
 [![Landing preview](https://github.com/CtrlAltDevelop/summa/actions/workflows/landing-preview.yml/badge.svg)](https://github.com/CtrlAltDevelop/summa/actions/workflows/landing-preview.yml)
 [![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
@@ -21,8 +24,6 @@
 *Persian-first, multi-currency, fed by bank SMS.*
 
 Flutter · Django · gRPC · PostgreSQL · Redis · Celery
-
-**[Live preview of the landing site →](https://ctrlaltdevelop.github.io/summa/)**
 
 </div>
 
