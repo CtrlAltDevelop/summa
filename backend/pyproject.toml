@@ -38,7 +38,7 @@ dependencies = [
 # Social sign-in, for talking to the providers.
 oauth = ["httpx>=0.28,<1.0"]
 # The challenge store that survives a restart and reaches every worker.
-redis = ["redis>=5.0,<9.0"]
+redis = ["redis>=8.2.0,<9.0"]
 # Authenticator-app second factors.
 totp = ["pyotp>=2.9,<3.0"]
 # An ASGI server and a WebSocket protocol implementation, for the notification
@@ -53,7 +53,7 @@ dev = [
   "fakeredis>=2.41.0,<3.0",
   # fakeredis 2.40 cannot read redis-py 8.2's `deprecated_args` wrapper and every
   # fake client then fails to build. Lift this once fakeredis supports 8.2.
-  "redis<8.2",
+  "redis<8.3",
   "mypy>=1.15",
   # Type stubs for the generated protobuf messages, so a misspelled field is a
   # type error rather than an AttributeError raised while answering a call.
