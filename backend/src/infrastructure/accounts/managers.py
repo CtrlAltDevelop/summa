@@ -6,6 +6,8 @@ through one of these two methods. That is deliberate -- it is what lets the
 normalisation, the unusable-password rule and the profile all be stated once.
 """
 
+from __future__ import annotations
+
 from typing import TYPE_CHECKING, Any
 
 from django.contrib.auth.base_user import BaseUserManager
