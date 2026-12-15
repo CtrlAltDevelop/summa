@@ -2,7 +2,7 @@
 
 # Summa
 
-**▶ [Live site](https://ctrlaltdevelop.github.io/summa/)** — static preview of the landing site; no backend, so prices are samples and
+**▶ [Live site](https://ctrlaltdev.me/summa/)** — static preview of the landing site; no backend, so prices are samples and
 the chat demo does not work.
 
 [![CI](https://github.com/CtrlAltDevelop/summa/actions/workflows/ci.yml/badge.svg?branch=develop&event=pull_request)](https://github.com/CtrlAltDevelop/summa/actions/workflows/ci.yml)
@@ -16,7 +16,7 @@ the chat demo does not work.
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 [![Redis](https://img.shields.io/badge/Redis-7-DC382D?logo=redis&logoColor=white)](https://redis.io/)
 [![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)](https://docs.docker.com/compose/)
-[![Live demo](https://img.shields.io/badge/demo-live-brightgreen)](https://ctrlaltdevelop.github.io/summa/)
+[![Live demo](https://img.shields.io/badge/demo-live-brightgreen)](https://ctrlaltdev.me/summa/)
 [![Last commit](https://img.shields.io/github/last-commit/CtrlAltDevelop/summa)](https://github.com/CtrlAltDevelop/summa/commits)
 
 **Personal accounting for Iran: see expenses, installments and assets in one place.**
@@ -45,7 +45,7 @@ From 900 px up (desktop and large tablets) Home becomes a dashboard with a sideb
 
 ### Landing site
 
-The public site lives in `landing/` (Vite and Three.js) with a live chat demo, today's prices from the backend API, an installment calculator and free tools. Copy and prices are editable in the admin. `make landing` (alongside `make run-lite`) serves it on `http://localhost:5173`. A [static preview](https://ctrlaltdevelop.github.io/summa/) is also on GitHub Pages; it has no backend, so prices are samples and the chat demo does not work. The prices in the screenshot are samples too.
+The public site lives in `landing/` (Vite and Three.js) with a live chat demo, today's prices from the backend API, an installment calculator and free tools. Copy and prices are editable in the admin. `make landing` (alongside `make run-lite`) serves it on `http://localhost:5173`. A [static preview](https://ctrlaltdev.me/summa/) is also on GitHub Pages; it has no backend, so prices are samples and the chat demo does not work. The prices in the screenshot are samples too.
 
 <p align="center">
   <img src="docs/screenshots/landing-full.png" alt="Landing site" width="60%">

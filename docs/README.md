@@ -4,7 +4,7 @@
 Research date: 1405/09/01 (2026-11-22).
 
 ## Recorded decisions
-- Stack: a Flutter app, a gRPC backend, and a landing site for introduction (similar to the structure of the taskforge project, which has no landing site). Details in [AGENTS.md](../AGENTS.md). [Live preview of the landing site](https://ctrlaltdevelop.github.io/summa/) (static, no backend).
+- Stack: a Flutter app, a gRPC backend, and a landing site for introduction (similar to the structure of the taskforge project, which has no landing site). Details in [AGENTS.md](../AGENTS.md). [Live preview of the landing site](https://ctrlaltdev.me/summa/) (static, no backend).
 - Backend: Django + grpcio. Iran only and Persian only (multiple currencies kept). Bot removed; bank SMS is automatic. Look and brand are different from phase one.
 
 ## Index
