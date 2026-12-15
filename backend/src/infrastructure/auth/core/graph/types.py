@@ -11,6 +11,8 @@ own GraphQL types are built on these. Importing `flows` here at module scope
 would drag `auth_core`'s models into a project that never installed them.
 """
 
+from __future__ import annotations
+
 from typing import TYPE_CHECKING
 
 import strawberry

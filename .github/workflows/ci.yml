@@ -14,23 +14,23 @@ permissions: {}
 jobs:
   backend:
     name: Backend
-    uses: CtrlAltDevelop/ci-workflows/.github/workflows/python-test.yml@v1.2.0
+    uses: CtrlAltDevelop/ci-workflows/.github/workflows/python-test.yml@v1.2.2
     permissions:
       contents: read
     with:
       working-directory: backend
-      python-version: "3.15"
+      python-version: "3.15.3"
       install: uv venv && uv pip install -e '.[dev,asgi,redis]'
       test-command: uv run --no-sync make check && uv run --no-sync make test
 
   app:
     name: App
-    uses: CtrlAltDevelop/ci-workflows/.github/workflows/flutter-android.yml@v1.2.0
+    uses: CtrlAltDevelop/ci-workflows/.github/workflows/flutter-android.yml@v1.2.2
     permissions:
       contents: read
     with:
       working-directory: app
-      flutter-version: "3.50.0"
+      flutter-version: "3.50.3"
 
   # No shared buf workflow exists: this is the only caller, so it stays inline.
   contract:
